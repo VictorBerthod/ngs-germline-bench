@@ -1,0 +1,26 @@
+# Documents de travail internes, non destinés à la publication
+docs/plan-*.md
+docs/environment.md
+
+# Matériel de formation tiers (clone de nextflow-io/training)
+nextflow-training/
+
+# Nextflow
+work/
+.nextflow/
+.nextflow.log*
+.nextflow.pid
+results/
+demo_results/
+*.nextflow.log
+
+# Données de référence et jeux de lecture, récupérés par script
+data/
+!data/README.md
+
+# Outillage local
+.claude/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
