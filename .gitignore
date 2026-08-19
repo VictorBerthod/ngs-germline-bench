@@ -1,6 +1,7 @@
 # Documents de travail internes, non destinés à la publication
 docs/plan-*.md
 docs/environment.md
+docs/session-*.md
 
 # Matériel de formation tiers (clone de nextflow-io/training)
 nextflow-training/
